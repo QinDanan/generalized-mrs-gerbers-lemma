@@ -1,0 +1,16 @@
+cff-version: "1.2.0"
+message: "Please cite the paper using the preferred citation below."
+title: "Disproof of the Generalized Mrs. Gerber's Lemma Conjecture on Finite Abelian Groups"
+authors:
+  - family-names: "Cao"
+    given-names: "Sen"
+repository-code: "https://github.com/QinDanan/generalized-mrs-gerbers-lemma"
+preferred-citation:
+  type: unpublished
+  title: "Disproof of the Generalized Mrs. Gerber's Lemma Conjecture on Finite Abelian Groups"
+  authors:
+    - family-names: "Cao"
+      given-names: "Sen"
+  year: 2026
+  doi: "10.5281/zenodo.24721332"
+  url: "https://doi.org/10.5281/zenodo.24721332"
